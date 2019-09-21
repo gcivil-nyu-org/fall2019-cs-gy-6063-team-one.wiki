@@ -1,4 +1,5 @@
 # High level context diagram
+
 # User personas
 ## Employer
 This user is an employer who is acting as a representative of their NYC-based organization and looking to find, interview, and hire job applications for their vacant positions. An employer can register for an account, post a job listing, filter/prioritize/review submitted applications, schedule interviews, accept/reject candidates, and search for job postings created by other organizations. 
