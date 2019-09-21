@@ -11,12 +11,21 @@ This is not the user, but rather the database system which is going to be used t
 ## Administrator
 This is a superuser with the ability to modify information in the database (e.g. edit account details, CRUD job listings) and view metadata including active/inactive applications, active/inactive users, and open/closed customer service requests.
 # Epics
-1. Candidate Registration
-2. Employer Registration
-3. Candidate Login
-4. Employer Login
-5. Candidate Profile Page
-6. Employer Profile Page
-7. Job Details Page
-8. Public Employer Details Page
-9. View Job Listings
+## Candidate Registration
+Candidates will be able to register here. They will have to enter information such as Name, DOB, email address, etc., along with an option to upload their resume.The registration will fail if the same email address is used. 
+## Employer Registration
+Employers can register here. Employers will enter information such as Company Name, Current Number of employees, HQ location, contact details etc. The registration will fail if the employer tries to login with an email address that already exists or an email address whose domain already exists within our application.
+## Candidate Login
+The candidate will be able to login, by providing either their username(email address)/password or login using google. The login fails if any of the credentials entered is wrong. 
+## Employer Login
+The employer will be able to login, by providing either their username(email address)/password or login using google. The login fails if any of the credentials entered is wrong. 
+## Candidate Profile Page
+The candidate will be able to view all the necessary candidate's information, which is only editable by the logged in candidate, for the logged in candidate's profile. If other users are viewing this page, it contains non editable fields.
+## Employer Profile Page
+This employer will be able to view all details pertaining to their company, which also has editable fields. This is only visible to the employer. The fields would be name, description, contact info etc. They will also be able to change their company logo here. 
+## View Job Listings
+Both the candidates and the employers will be able to see the Job Listings, which will contain all the jobs posted by any company/employer. The functionality for both employer and the candidate will be identical, where they can search for jobs, filter jobs etc. 
+## Job Details Page
+Once a user clicks on one of the job listings, they will be able to see a Jobs details page, which will contain all information about the job, such as title, position, salary, company, posted date etc. The employer can only view this page, with no additional functionality, whereas the candidate can choose to apply to this job. The candidate will also see an application status, if they have already applied to the job. 
+## Public Employer Details Page
+The employer will also be able to expose a publicly accessible(to users who are registered to Uplyft) profile page, which will contains all non-sensitive company data, along with their top job listings. Any candidate/employer will be able to view this page.
