@@ -7,6 +7,7 @@ This user is an individual who is seeking employment at an NYC-based organizatio
 ## Provider
 This is not the user, but rather the database system which is going to be used to store our schemas (user credentials, job listings, etc.) and will process are database queries to serve the requests of the other users (employers, candidates, and administrators). 
 ## Administrator
+This is a superuser with the ability to modify information in the database (e.g. edit account details, CRUD job listings) and view metadata including active/inactive applications, active/inactive users, and open/closed customer service requests.
 # Epics
 1. Candidate Registration
 2. Employer Registration
