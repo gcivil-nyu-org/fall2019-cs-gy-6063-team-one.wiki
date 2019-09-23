@@ -22,7 +22,7 @@ The employer will be able to login, by providing either their username(email add
 The candidate will be able to view all the necessary candidate's information, which is only editable by the logged in candidate, for the logged in candidate's profile. If other users are viewing this page, it contains non editable fields.
 ## Employer Profile Page
 This employer will be able to view all details pertaining to their company, which also has editable fields. This is only visible to the employer. The fields would be name, description, contact info etc. They will also be able to change their company logo here. 
-## View Job Listings
+## View/Search/Filter Job Listings
 Both the candidates and the employers will be able to see the Job Listings, which will contain all the jobs posted by any company/employer. The functionality for both employer and the candidate will be identical, where they can search for jobs, filter jobs etc. 
 ## Job Details Page
 Once a user clicks on one of the job listings, they will be able to see a Jobs details page, which will contain all information about the job, such as title, position, salary, company, posted date etc. The employer can only view this page, with no additional functionality, whereas the candidate can choose to apply to this job. The candidate will also see an application status, if they have already applied to the job. 
