@@ -8,7 +8,7 @@ This user is an individual who is seeking employment at an NYC-based organizatio
 ## Provider
 This is not the user, but rather the database system which is going to be used to store our schemas (user credentials, job listings, etc.) and will process are database queries to serve the requests of the other users (employers, candidates, and administrators). 
 ## Administrator
-This is a superuser with the ability to modify information in the database (e.g. edit account details, CRUD job listings) and view metadata including active/inactive applications, active/inactive users, and open/closed customer service requests.
+This user will be able to update emails and passwords of the users of this application
 # Epics
 ## Candidate Registration
 Candidates will be able to register here. They will have to enter information such as Name, DOB, email address, etc., along with an option to upload their resume.The registration will fail if the same email address is used. 
@@ -30,3 +30,5 @@ Once a user clicks on one of the job listings, they will be able to see a Jobs d
 The employer will also be able to expose a publicly accessible(to users who are registered to Uplyft) profile page, which will contains all non-sensitive company data, along with their top job listings. Any candidate/employer will be able to view this page.
 ## Comparing Jobs/Candidates
 Here, based on the type of user, the comparison changes. The employer can compare candidates and the candidates can compare jobs. For each type of comparison, we will have different fields in the comparison table. For example, to compare jobs, we will have the Job Position, Salary etc, whereas to compare candidates, we will have fields like Experience, Skills etc
+## Update Emails and Password
+The administrator will be able to update the email address and passwords of the users of this application.
