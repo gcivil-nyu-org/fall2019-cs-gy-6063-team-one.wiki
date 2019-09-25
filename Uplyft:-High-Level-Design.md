@@ -1,4 +1,3 @@
-# Uplyft (NYC Jobs)
 # High level context diagram
 ![High level Design](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-one/blob/master/high%20level%20context%20diagram%20v2.png)
 # User personas
