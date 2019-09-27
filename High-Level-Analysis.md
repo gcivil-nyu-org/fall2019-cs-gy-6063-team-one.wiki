@@ -1,5 +1,5 @@
 # High level context diagram
-![High level Design](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-one/blob/master/high%20level%20context%20diagram%20v2.png)
+![High level Design](https://github.com/gcivil-nyu-org/fall2019-cs-gy-6063-team-one/blob/master/high%20level%20context%20diagram.png)
 # User personas
 ## Employer
 This user is an employer who is acting as a representative of their NYC-based organization and looking to find, interview, and hire job applications for their vacant positions. An employer can register for an account, post a job listing, filter/prioritize/review submitted applications, schedule interviews, accept/reject candidates, and search for job postings created by other organizations. 
