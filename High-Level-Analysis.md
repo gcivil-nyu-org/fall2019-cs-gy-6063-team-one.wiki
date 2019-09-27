@@ -32,3 +32,7 @@ The employer will also be able to expose a publicly accessible(to users who are 
 Here, based on the type of user, the comparison changes. The employer can compare candidates and the candidates can compare jobs. For each type of comparison, we will have different fields in the comparison table. For example, to compare jobs, we will have the Job Position, Salary etc, whereas to compare candidates, we will have fields like Experience, Skills etc
 ## Update Emails and Password
 The administrator will be able to update the email address and passwords of the users of this application.
+## Review/Accept/Reject Applications
+An employer will be able to review and accept/reject applications. 
+## View Status of Submitted Applications 
+A candidate will be able to view a summary of all submitted applications. The summary will include a link to the original job details page, the status of the application (DRAFT, SUBMITTED, OFFERED, REJECTED), date of submission, and date of application response. 
