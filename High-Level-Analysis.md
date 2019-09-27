@@ -34,5 +34,5 @@ Here, based on the type of user, the comparison changes. The employer can compar
 The administrator will be able to update the email address and passwords of the users of this application.
 ## Review/Accept/Reject Applications
 An employer will be able to review and accept/reject applications. 
-## View Status of Submitted Applications 
+## View Submitted Application Status 
 A candidate will be able to view a summary of all submitted applications. The summary will include a link to the original job details page, the status of the application (DRAFT, SUBMITTED, OFFERED, REJECTED), date of submission, and date of application response. 
