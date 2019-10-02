@@ -8,3 +8,6 @@ This is the High Level Design, where UML diagrams live.
 
 ### Employer profile
 ![Employer profile](https://www.lucidchart.com/publicSegments/view/a24c74c2-5c93-4548-a40c-03a163b52b65/image.png)
+
+### Job details
+![Job details](https://www.lucidchart.com/publicSegments/view/5dedd34b-274c-41c2-a5ca-a20ba385820b/image.png)
