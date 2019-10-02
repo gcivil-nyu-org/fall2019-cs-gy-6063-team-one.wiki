@@ -14,3 +14,6 @@ This is the High Level Design, where UML diagrams live.
 
 ### Public employer details
 ![Public employer details](https://www.lucidchart.com/publicSegments/view/b49c05ab-f4d0-4a49-a8ee-d99486e238e4/image.png)
+
+### View, search and filter job listings
+![View, search and filter job listings](https://www.lucidchart.com/publicSegments/view/43780121-60d2-4113-b4d5-aca3536d61ea/image.png)
