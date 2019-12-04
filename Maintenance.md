@@ -1,6 +1,29 @@
 ## Maintenance
 
 
+
+### Jobs and Departments
+
+1. in the terminal, launch Django's Python REPL environment:
+
+     ```shell
+    python3 manage.py shell
+    ```
+
+2. in Python REPL:
+
+    ```python
+    from maintenance_worker import manage_jobs; manage_jobs.load_jobs()
+    ```
+
+    ***Note:*** due to high volume of job postings in the vault, this command may take a few seconds to execute.
+
+3. check your database for the changes.
+
+***Limitation:*** job loading script currently check duplicate records in `Department` table but not the `Job` table. Therefore, running this command multiple times may result in excessive records in the database.
+
+
+
 ### Demo users
 
 Follow the following steps to reset candidates/employers in the database:
@@ -33,23 +56,3 @@ Follow the following steps to reset candidates/employers in the database:
     ```
 
 3. check your database for the changes.
-
-### Jobs and Departments
-
-1. in the terminal, launch Django's Python REPL environment:
-
-     ```shell
-    python3 manage.py shell
-    ```
-
-2. in Python REPL:
-
-    ```python
-    from maintenance_worker import manage_jobs; manage_jobs.load_jobs()
-    ```
-
-    ***Note:*** due to high volume of job postings in the vault, this command may take a few seconds to execute.
-
-3. check your database for the changes.
-
-***Limitation:*** job loading script currently check duplicate records in `Department` table but not the `Job` table. Therefore, running this command multiple times may result in excessive records in the database.
