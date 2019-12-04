@@ -23,6 +23,7 @@
 ***Limitation:*** job loading script currently check duplicate records in `Department` table but not the `Job` table. Therefore, running this command multiple times may result in excessive records in the database.
 
 
+----
 
 ### Demo users
 
